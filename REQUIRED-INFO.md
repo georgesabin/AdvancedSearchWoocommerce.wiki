@@ -1,0 +1,2 @@
+1) https://github.com/YahnisElsts/plugin-update-checker#github-integration
+2) When before create a release, should to modify Stable tag from readme.txt file and Version from advanced-search-woocommerce.php file and after this create the release.
